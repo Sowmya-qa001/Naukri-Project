@@ -2,3 +2,8 @@ Git Notes
 git add .
 git commit -m "Message"
 git push
+
+git checkout main
+git pull
+git checkout QA-001
+git push
